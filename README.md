@@ -1,8 +1,8 @@
 # CS26B Paint Project
 
-**Name:**
+**Name:*Alina Usman*
 
-**Roll Number:**
+**Roll Number:*Bscs26058*
 
 **Deadline:** 16 December 2026
 
@@ -122,6 +122,41 @@ will lose these marks.
 ## My Project (fill this in)
 
 **How to use my program (controls):**
+Exit the Program : Q
+
+Change the colour to Red : R
+
+Change the colour to grey : G
+
+Tint the colour : W
+
+Change FPS : D
+
+Toggle Line Mode : L
+
+Cycle Selected Shape : P
+
+Toggle Shape Mode : K
+
+Cycle Scale Size : =
+
+Crop Toggle : C
+
+Stretch Cropped Area : D
+
+Write Text in Cropped Area : T
+
+Mirror Image : M
+
+Refresh and increase image border : B
+
+Increase border but frame old data : F
+
+Left Click to Input selected action
+
+Some things require inputting into the console
+
+
 
 - 
 
@@ -135,4 +170,5 @@ will lose these marks.
 
 **Known problems / things that do not work:**
 
+Stretching excessively may lead to the program crashing (array goes out of bounds)
 - 
