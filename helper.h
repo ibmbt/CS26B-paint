@@ -27,7 +27,7 @@ void close_display();
 // ---------------------------------------------------------------------------
 
 Position get_mouse_pos();          // mouse position in picture coordinates
-
+Position get_screen_mouse_pos();
 bool is_mouse_left_down();         // true in every frame while the button is held
 bool is_mouse_right_down();
 bool is_mouse_left_pressed();      // true only in the one frame the button goes down
@@ -39,6 +39,7 @@ bool is_mouse_right_pressed();
 
 bool is_key_down(int key_code);     // true in every frame while the key is held
 bool is_key_pressed(int key_code);  // true only in the one frame the key goes down
+int get_char_pressed();
 
 // ---------------------------------------------------------------------------
 // Time
